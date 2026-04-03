@@ -1,0 +1,303 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background-color: #b1d38e;
+}
+.navbar{
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+    padding: 15px 5%;
+    background-color:#038473;
+    position: sticky;
+    top: 0; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.logo img {
+    height: 50px;
+}
+
+.navtitle h1{
+    color: #343752;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+.navlinks{
+    display: flex;
+    gap: 25px;
+}
+.navlinks a{
+    text-decoration: none;
+    color: #1139d7;
+    font-weight: bold;
+    position: relative;
+    padding: 5px 0;
+    transition: color 0.3s ease;
+}
+.navlinks a::after{
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: 0;
+    background-color: #082186;
+    transition: 0.3s ease;
+}
+.navlinks a:hover::after{
+    width: 100%;
+    
+}
+.navlinks a:hover{
+    color: #f8f8fa;
+    
+}
+.nav-left{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.navtitle h1{
+    margin: 0;
+    font-size: 22px;
+    color: #eeeef0;
+}
+/* Help Guidance Styles */
+.help-guidance {
+    padding: 100px 0;
+    background: #f8f9fa;
+}
+
+.help-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.section-subtitle {
+    font-size: 1.2rem;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto 0;
+}
+
+/* Booking Steps */
+.booking-guide {
+    margin-bottom: 5rem;
+}
+
+.guide-steps {
+    display: flex;
+    gap: 2rem;
+    overflow-x: auto;
+    padding: 2rem 0;
+    scrollbar-width: none;
+}
+
+.guide-steps::-webkit-scrollbar {
+    display: none;
+}
+
+.step {
+    flex: 0 0 280px;
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    opacity: 0.7;
+    transform: scale(0.9);
+}
+
+.step.active {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 20px 60px rgba(74, 124, 89, 0.2);
+    border: 3px solid #4a7c59;
+}
+
+.step-number {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(45deg, #4a7c59, #68a063);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 auto 1.5rem;
+}
+
+.step h3 {
+    color: #2d5a27;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+/* Quick Tips */
+.quick-tips {
+    background: white;
+    padding: 3rem;
+    border-radius: 20px;
+    margin-bottom: 3rem;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+.quick-tips h3 {
+    text-align: center;
+    color: #2d5a27;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+}
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.tip {
+    display: flex;
+    gap: 1rem;
+    padding: 1.5rem;
+    border-left: 4px solid #4a7c59;
+    background: #f8f9fa;
+    border-radius: 10px;
+}
+
+.tip i {
+    font-size: 2rem;
+    color: #4a7c59;
+    flex-shrink: 0;
+}
+
+.tip h4 {
+    color: #2d5a27;
+    margin-bottom: 0.5rem;
+}
+
+/* Troubleshooting */
+.troubleshooting {
+    background: white;
+    padding: 3rem;
+    border-radius: 20px;
+    margin-bottom: 3rem;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+}
+
+.troubleshooting h3 {
+    text-align: center;
+    color: #2d5a27;
+    margin-bottom: 2rem;
+}
+
+.trouble-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.trouble-item {
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+}
+
+.trouble-item:nth-child(1) { border: 2px solid #ff6b35; background: #fff5f5; }
+.trouble-item:nth-child(2) { border: 2px solid #f7931e; background: #fff8f0; }
+.trouble-item:nth-child(3) { border: 2px solid #4a7c59; background: #f0f7f4; }
+
+.trouble-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 auto 1rem;
+}
+
+.trouble-icon.error { background: #ff6b35; color: white; }
+.trouble-icon.warning { background: #f7931e; color: white; }
+.trouble-icon.success { background: #4a7c59; color: white; }
+
+.help-link {
+    display: inline-block;
+    color: #4a7c59;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    border: 2px solid #4a7c59;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.help-link:hover {
+    background: #4a7c59;
+    color: white;
+}
+
+/* Emergency Contacts */
+.emergency-contacts {
+    background: linear-gradient(135deg, #2d5a27, #4a7c59);
+    color: white;
+    padding: 3rem;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.emergency-contacts h3 {
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+}
+
+.contacts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+.contact-card {
+    background: rgba(255,255,255,0.1);
+    padding: 2rem;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.contact-card i {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.contact-card h4 {
+    margin-bottom: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .guide-steps {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .step {
+        flex: none;
+    }
+    
+    .tips-grid,
+    .trouble-grid,
+    .contacts-grid {
+        grid-template-columns: 1fr;
+    }
+}

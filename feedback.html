@@ -1,0 +1,88 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="help.css">
+</head>
+<body>
+     <nav class="navbar">
+    <div class="nav-left">
+        <div class="logo">
+            <img src="images/loooogoo.png" alt="">
+        </div>
+        <div class="navtitle">
+            <h1>Environment</h1>
+        </div>
+    </div>
+    <div class="navlinks">
+        <a href="index.html" class="link">Home</a>
+        <a href="Aboutus.html" class="link">About Us</a>
+        <a href="contact.html" class="link">Contact</a>
+        <a href="promotion.html" class="link">Promo</a>
+        <a href="services.html" class="link">Services</a>
+        <a href="discount.html" class="link">Discount</a>
+        <a href="help.html" class="link">⚠️Help</a>
+    </div>
+</nav>
+</nav>
+
+
+<section class="feedback-box-section">
+    <div class="container">
+        <div class="feedback-box"><br>
+            <div class="feedback-header" style="text-align: center;">
+                <h3 style="text-align: center;">Share Your Experience</h3> <br>
+                <p style="text-align: center;">Tell us about your nature adventure!</p><br>
+            </div>
+            
+            <form class="feedback-form" id="feedbackForm" style="text-align: center;">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Your Name" required style="text-align: center;">
+                </div><br>
+                
+                <div class="form-group" style="text-align: center;">
+                    <select id="service" required> <br>
+                        <option value="">Which service did you enjoy?</option> <br>
+                        <option value="forest">Forest Trip</option>
+                        <option value="mountain">Water Falls Trip</option>
+                        <option value="rafting">Lake Trip</option>
+                        <option value="bathing">Being Greatful to See The Hidden Stairs</option>
+                        <option value="birds">Bird Watching</option>
+                        <option value="planting">Eco-Planting</option>
+                    </select>
+                </div>
+                
+                <div class="form-group full-width" style="text-align: center;">
+                    <textarea id="message" rows="5" placeholder="Tell us about your experience... What did you love? Any suggestions?" required style="text-align: center;"></textarea>
+                </div>
+                
+                <div class="form-rating" style="text-align: center;">
+                    <label>Your Rating:</label>
+                    <div class="stars-input">
+                        <span data-rating="1">★</span>
+                        <span data-rating="2">★</span>
+                        <span data-rating="3">★</span>
+                        <span data-rating="4">★</span>
+                        <span data-rating="5">★</span>
+                    </div>
+                    <input type="hidden" id="rating" value="0">
+                </div>
+                
+                <button type="submit" class="submit-btn" style="text-align: center;">
+                    <span style="text-align: center;">Send Feedback</span>
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+            
+            <div class="feedback-success" id="successMsg" style="display: none;">
+                <i class="fas fa-check-circle"></i>
+                <h4 style="text-align: center;">Thank You!</h4>
+                <p style="text-align: center;">Your feedback has been submitted. We'll review it shortly!</p>
+            </div>
+        </div>
+    </div>
+</section>
+</body>
+</html>

@@ -1,0 +1,222 @@
+/* Feedback Section Styles */
+.feedback-section {
+    padding: 120px 0;
+    background: linear-gradient(135deg, #f8f9fa 0%, white 100%);
+    position: relative;
+}
+
+.feedback-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #e8f5e8, transparent);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.rating-summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.stars {
+    color: #ffd23f;
+    font-size: 1.5rem;
+}
+
+.rating-score {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2d5a27;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin-bottom: 4rem;
+}
+
+.testimonial-card {
+    background: white;
+    padding: 2.5rem 2rem;
+    border-radius: 25px;
+    box-shadow: 0 15px 50px rgba(0,0,0,0.08);
+    transition: all 0.4s ease;
+    border: 1px solid #f0f7f4;
+    position: relative;
+    overflow: hidden;
+}
+
+.testimonial-card::before {
+    content: '"';
+    position: absolute;
+    top: 20px;
+    left: 25px;
+    font-size: 4rem;
+    color: #e8f5e8;
+    font-family: serif;
+    z-index: 0;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 70px rgba(0,0,0,0.15);
+}
+
+.featured-testimonial {
+    grid-column: span 2;
+    background: linear-gradient(135deg, #f0f7f4 0%, #e8f5e8 100%);
+    border: 2px solid #4a7c59;
+}
+
+@media (max-width: 768px) {
+    .featured-testimonial {
+        grid-column: span 1;
+    }
+}
+
+.testimonial-header {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #4a7c59;
+}
+
+.testimonial-meta h4 {
+    color: #2d5a27;
+    margin-bottom: 0.25rem;
+    font-size: 1.2rem;
+}
+
+.location {
+    color: #4a7c59;
+    font-weight: 500;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.testimonial-card p {
+    color: #333;
+    line-height: 1.7;
+    font-size: 1.05rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+    z-index: 1;
+    font-style: italic;
+}
+
+.testimonial-footer {
+    display: flex;
+    justify-content: flex-end;
+    position: relative;
+    z-index: 1;
+}
+
+.date {
+    color: #999;
+    font-size: 0.9rem;
+}
+
+/* Review CTA */
+.review-cta {
+    background: linear-gradient(135deg, #2d5a27, #4a7c59);
+    color: white;
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.review-cta h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.review-cta p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 15px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.btn-primary {
+    background: white;
+    color: #2d5a27 !important;
+    box-shadow: 0 10px 30px rgba(255,255,255,0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(255,255,255,0.4);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: white !important;
+    border: 2px solid white;
+}
+
+.btn-secondary:hover {
+    background: white;
+    color: #2d5a27 !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn-primary, .btn-secondary {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+.form-group{
+   margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    border: 100px black;
+    box-shadow: 0 15px 40px rgba(255,255,255,0.4);
+}
